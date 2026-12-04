@@ -82,7 +82,8 @@ I'm passionate about building scalable, reliable and automated data platforms th
 
 ## Featured Projects
 
-### 🏦 Banking Streaming ELT Pipeline
+### 🏦 [Banking Streaming ELT Pipeline](https://github.com/siham50/banking-streaming-pipeline)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siham50/banking-streaming-pipeline)
 
 An end-to-end cloud data platform combining historical batch ingestion and real-time streaming within a Medallion Lakehouse architecture.
 
@@ -125,7 +126,7 @@ A fully automated, self-hosted CI/CD infrastructure covering the entire developm
 
 ## Professional Experience
 
-**Data Engineering Intern — DGSSI**  
+**Data Engineering Intern at DGSSI (Direction générale de la sécurité des systèmes d'information)**  
 July – August 2026
 
 Designed a sovereign data analytics platform for automated penetration testing report processing.
