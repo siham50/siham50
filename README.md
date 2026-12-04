@@ -1,24 +1,28 @@
-# Hi there, I'm Siham 👋
+# Hi there, I'm Siham 
 
 ### Data Engineer | Big Data & Cloud | Data Architecture
 
-I'm a final-year Computer Science Engineering student at ENSA Tétouan, specializing in Data Engineering.
+I'm a final-year Computer/Software Engineering student at ENSA Tétouan, specializing in Data Engineering.
 
 I'm passionate about building scalable, reliable and automated data platforms that transform raw data into actionable insights. My interests span the entire data lifecycle, from batch and real-time ingestion to transformation, orchestration, data modeling and analytics.
 
-- 🎓 Computer Science Engineering — Master's level (Bac+5)
-- ☁️ Building end-to-end data pipelines on Azure & Databricks
-- ⚡ Passionate about Big Data, distributed computing and streaming architectures
-- 🔍 Seeking a 4–6 month Data Engineering internship starting January 2027
+- Computer/Software Engineering - Master's level (Bac+5)
+- Building end-to-end data pipelines on Azure & Databricks
+- Passionate about Big Data, distributed computing and streaming architectures
+- Seeking a 4–6 month Data Engineering internship starting January 2027
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### Data Engineering & Big Data
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -53,7 +57,7 @@ I'm passionate about building scalable, reliable and automated data platforms th
 
 ---
 
-## 🧩 Core Competencies
+## Core Competencies
 
 - Batch & Real-Time Data Processing
 - ETL / ELT Pipeline Development
@@ -68,7 +72,7 @@ I'm passionate about building scalable, reliable and automated data platforms th
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🏦 Banking Streaming ELT Pipeline
 
@@ -111,7 +115,7 @@ A fully automated, self-hosted CI/CD infrastructure covering the entire developm
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 **Data Engineering Intern — DGSSI**  
 July – August 2026
@@ -127,7 +131,7 @@ Designed a sovereign data analytics platform for automated penetration testing r
 
 ---
 
-## 🌱 Currently Exploring
+## Currently Exploring
 
 - Distributed data processing at scale
 - Cloud-native data architectures
@@ -136,7 +140,7 @@ Designed a sovereign data analytics platform for automated penetration testing r
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 I'm always interested in discussing Data Engineering, cloud architectures and innovative data projects.
 
