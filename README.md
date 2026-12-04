@@ -1,5 +1,7 @@
 # Hi there, I'm Siham 
 
+*Never confined by what I know, always driven by what I could learn.*
+
 ### Data Engineer | Big Data & Cloud | Data Architecture
 
 I'm a final-year Computer/Software Engineering student at ENSA Tétouan, specializing in Data Engineering.
@@ -22,7 +24,7 @@ I'm passionate about building scalable, reliable and automated data platforms th
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 ### Data Engineering & Big Data
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -54,6 +56,12 @@ I'm passionate about building scalable, reliable and automated data platforms th
 ### Business Intelligence
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Apache Superset](https://img.shields.io/badge/Apache%20Superset-20A6C9?style=for-the-badge)
+
+### LLMs & Generative AI
+![LLMs](https://img.shields.io/badge/Large_Language_Models-412991?style=for-the-badge)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
+![Docling](https://img.shields.io/badge/Docling-4589FF?style=for-the-badge)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
 ---
 
