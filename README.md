@@ -52,6 +52,8 @@ I'm passionate about building scalable, reliable and automated data platforms th
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### Business Intelligence
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -62,6 +64,10 @@ I'm passionate about building scalable, reliable and automated data platforms th
 ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
 ![Docling](https://img.shields.io/badge/Docling-4589FF?style=for-the-badge)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+### Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ---
 
@@ -77,6 +83,11 @@ I'm passionate about building scalable, reliable and automated data platforms th
 - Workflow Orchestration & Automation
 - Data Quality, Validation & Testing
 - CI/CD & Containerization
+- Monitoring & Observability
+- Data Pipeline Reliability
+- Infrastructure Monitoring & Metrics Visualization
+- REST API Testing & Validation
+- Linux System Administration
 
 ---
 
