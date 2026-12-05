@@ -170,8 +170,6 @@ Designed a sovereign data analytics platform for automated penetration testing r
 I'm always interested in discussing Data Engineering, cloud architectures and innovative data projects.
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elmaaroufi.siham55@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siham50)
-
 ---
 
 *Building reliable data pipelines today, engineering scalable data platforms for tomorrow.*
