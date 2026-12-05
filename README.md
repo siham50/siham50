@@ -61,7 +61,6 @@ I'm passionate about building scalable, reliable and automated data platforms th
 
 ### LLMs & Generative AI
 ![LLMs](https://img.shields.io/badge/Large_Language_Models-412991?style=for-the-badge)
-![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
 ![Docling](https://img.shields.io/badge/Docling-4589FF?style=for-the-badge)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
@@ -93,7 +92,7 @@ I'm passionate about building scalable, reliable and automated data platforms th
 
 ## Featured Projects
 
-### 🏦 [Banking Streaming ELT Pipeline](https://github.com/siham50/banking-streaming-pipeline)  
+###  [Banking Streaming ELT Pipeline](https://github.com/siham50/banking-streaming-pipeline)  
 
 An end-to-end cloud data platform combining historical batch ingestion and real-time streaming within a Medallion Lakehouse architecture.
 
@@ -109,7 +108,7 @@ An end-to-end cloud data platform combining historical batch ingestion and real-
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siham50/banking-streaming-pipeline)
 
-### 🌦️ [Weather ELT Pipeline](https://github.com/siham50/Weather-ELT-Pipeline)  
+###  [Weather ELT Pipeline](https://github.com/siham50/Weather-ELT-Pipeline)  
 
 A hybrid batch and streaming data platform for automated weather data ingestion, transformation and visualization.
 
@@ -124,7 +123,7 @@ A hybrid batch and streaming data platform for automated weather data ingestion,
 
 [![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/siham50/Weather-ELT-Pipeline)
 
-### ⚙️ [Self-Hosted CI/CD Pipeline](https://github.com/siham50/ci-cd-pipeline)  
+###  [Self-Hosted CI/CD Pipeline](https://github.com/siham50/ci-cd-pipeline)  
 
 A fully automated, self-hosted CI/CD infrastructure covering the entire development-to-deployment lifecycle.
 
